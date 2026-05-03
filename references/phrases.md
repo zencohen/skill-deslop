@@ -26,6 +26,33 @@ Remove these. State the content directly.
 
 Any "here's what/this/that" construction is throat-clearing before the point. Cut it and state the point.
 
+## Sentence-Start Affirmations and Acknowledgments
+
+These come from RLHF-trained agreeableness and from the model defaulting to a low-risk acknowledgment under uncertainty. They feel polite the first time and formulaic by the third. If the phrase functions as acknowledgment without adding content, cut it. The next sentence does the work.
+
+- "Great question."
+- "That's a great question."
+- "That's a really good point."
+- "Excellent point."
+- "Interesting point."
+- "Absolutely."
+- "Certainly."
+- "Of course."
+- "Sure thing."
+- "Got it."
+- "Makes sense."
+- "Fair point."
+- "Right."
+- "Yes — and..."
+- "Honestly,"
+- "To be honest,"
+- "I think,"
+- "I would say,"
+- "In my opinion,"
+- "It's a great question, and..."
+
+This is a behavior class, not a closed list. Any phrase that opens a sentence with validation, agreement, or hedged self-attribution before the substantive claim belongs here. Watch for new variants ("That's such a specific X," "What a thoughtful question," "I love that you asked"). The fix is the same: delete the opener; start with the substantive sentence.
+
 ## Emphasis Crutches
 
 These add no meaning. Delete them.
